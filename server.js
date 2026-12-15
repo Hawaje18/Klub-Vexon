@@ -487,3 +487,4 @@ app.listen(PORT, () => {
   console.log(`Serwer VEXON działa na http://localhost:${PORT}`);
   console.log(`Administrator: ${ADMIN_EMAIL}`);
 });
+  
