@@ -1,0 +1,17 @@
+{
+  "siteName": "VEXON",
+  "subtitle": "Klub Minecraft 1.21+ — Anarchia.gg & Banan SMP",
+  "announcement": "Rekrutacja otwarta! Wbijaj na Anarchia.gg oraz Banan SMP i graj z ekipą VEXON.",
+  "websiteUrl": "https://vexonsmp.netlify.app",
+  "applyUrl": "https://tally.so/r/rDlL9N",
+  "servers": [
+    {
+      "name": "ANARCHIA.GG",
+      "description": "Wspólne wypady, baza, akcja i wsparcie na serwerze."
+    },
+    {
+      "name": "BANAN SMP",
+      "description": "Rozwój, wspólne projekty, surowce i luźna zajawka."
+    }
+  ]
+}
